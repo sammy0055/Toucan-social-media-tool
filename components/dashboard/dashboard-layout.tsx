@@ -6,7 +6,6 @@ import { Button } from "@/components/ui/button"
 
 import { Sidebar } from "./sidebar"
 import { MobileNav } from "./mobile-nav"
-import { Sparkles } from "lucide-react"
 
 interface DashboardLayoutProps {
   children: React.ReactNode
@@ -16,7 +15,7 @@ interface DashboardLayoutProps {
 
 export function DashboardLayout({ children, title, description }: DashboardLayoutProps) {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-background via-background to-primary/5">
+    <div className="min-h-screen bg-linear-to-br from-background via-background to-primary/5">
       <Sidebar />
       <MobileNav />
       <main className="lg:pl-64">
@@ -30,7 +29,7 @@ export function DashboardLayout({ children, title, description }: DashboardLayou
             </div>
             <Button
               asChild
-              className="hidden sm:flex gap-2 bg-gradient-to-r from-primary to-accent hover:shadow-lg hover:shadow-primary/20"
+              className="hidden sm:flex gap-2 bg-linear-to-r from-primary to-accent hover:shadow-lg hover:shadow-primary/20"
             >
               <Link href="/pricing">Upgrade Plan</Link>
             </Button>
